@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "First Responder",
+    "slug": "first-responder",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "firstresponder",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.firstresponder.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0b0b0f"
+      },
+      "package": "com.firstresponder.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
